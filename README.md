@@ -1,11 +1,31 @@
-<div align="center">
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+# 💝 Valentine Love Portal
 
-  <h1>Built with AI Studio</h2>
+A personalized, AI-powered Valentine's Day website built with React and the Gemini API.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Local Setup
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+1. **Install Dependencies**:
+   ```bash
+   npm install
+   ```
 
-</div>
+2. **Set up API Key**:
+   The app uses `process.env.API_KEY`. If you are using Vite, you can create a `.env` file:
+   ```env
+   VITE_API_KEY=your_gemini_api_key_here
+   ```
+
+3. **Run Development Server**:
+   ```bash
+   npm run dev
+   ```
+
+4. **View the App**:
+   Open your browser to `http://localhost:5173`.
+
+## Features
+- **Name Entry**: Personalized experience based on your girlfriend's name.
+- **Valentine's Week Journey**: Explore all 7 days of romance.
+- **AI Sweet Notes**: Real-time flirty and romantic lines generated via Gemini.
+- **Holi Surprise**: A cheeky seasonal teaser at the bottom.
